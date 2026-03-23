@@ -30,7 +30,7 @@ function displayData(product) {
         class="bg-white rounded-2xl shadow-2xl overflow-hidden hover:shadow-3xl">
         <div class="relative">
         <div class="absolute inset-0 bg-gradient-to-br from-purple-400 to-indigo-600 opacity-75"></div>
-       <a href="./productView.html"> <img  src="${image}" alt="${title}" class="w-full h-64 object-cover transform hover:scale-105 transition duration-300 ease-in-out"></a>
+       <a href="./productView.html"> <img  src="${image}" alt="${title}" class="w-full h-64 object-cover transform hover:scale-105 transition duration-300 ease-in-out relative z-10"></a>
         <div
             class="absolute top-4 right-4 bg-gray-100 text-xs font-bold px-3 py-2 rounded-full z-20 transform rotate-12">
             ${discount.toFixed(1)}% OFF</div>
